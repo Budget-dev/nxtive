@@ -3,11 +3,10 @@ node_modules/
 out/
 .firebase/
 tsconfig.tsbuildinfo
-.env
-.env.local
 .env.*.local
 *.log
 .DS_Store
 .data/
 functions/lib/
 functions/node_modules/
+config.bat
